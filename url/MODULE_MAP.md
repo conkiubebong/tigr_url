@@ -17,6 +17,8 @@ Distribution `tigr-url` installs with `daomai install tigr-url` and exposes `imp
 
 Verified targets: windows-x64 (interpreter and native).
 
+Paths in this file are relative to the repository root.
+
 ## Source ownership
 
 - `url/__init__.tg` public exports and the legacy API
@@ -25,3 +27,8 @@ Verified targets: windows-x64 (interpreter and native).
 ## Dependencies
 
 - No import edges outside the package.
+
+## Documentation, tests and benchmarks
+
+- `url/docs/`: user documentation; [index](docs/README.md).
+- `tests/`: run `tests/run_tests.ps1`; benchmarks in `tests/benchmarks/`; generators in `tests/tools/`.

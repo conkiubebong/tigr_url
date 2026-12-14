@@ -57,7 +57,7 @@ def main() -> None:
             shown += 1
             print("IDNA FAIL", source, "got", got, "want", want)
     print("wpt idna:", good, "/", total)
-    # Known difference: "xn--a.ß" (a Punycode label that decodes to U+0080); see README.
+    # Known difference: "xn--a.ß" (a Punycode label that decodes to U+0080); see url/docs/troubleshooting.md.
     assert good >= total - 1
 
 

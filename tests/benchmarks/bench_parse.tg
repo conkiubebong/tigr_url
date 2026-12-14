@@ -1,6 +1,6 @@
 from url import parse
 
-# Throughput benchmark. Run: daomai run --path . tests/bench_parse.tg [count]
+# Throughput benchmark. Run: daomai run --path . tests/benchmarks/bench_parse.tg
 # Time it from the shell, for example with Measure-Command.
 
 
