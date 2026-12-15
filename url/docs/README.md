@@ -1,6 +1,6 @@
 # url documentation
 
-`daomai install tigr-url` installs the import `url`. It is pure Tigr and has no module dependencies.
+`daomai install tigr_url` installs the import `url`. It is pure Tigr and has no module dependencies.
 
 | Page | Read it to |
 | --- | --- |

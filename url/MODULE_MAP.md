@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Distribution `tigr-url` installs with `daomai install tigr-url` and exposes `import url`. No module dependencies.
+Distribution `tigr_url` installs with `daomai install tigr_url` and exposes `import url`. No module dependencies.
 
 | Capability | Public API | Source |
 | --- | --- | --- |

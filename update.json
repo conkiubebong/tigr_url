@@ -1,5 +1,5 @@
 {
-  "name": "tigr-url",
+  "name": "tigr_url",
   "description": "WHATWG URL parsing, RFC 3986 resolution, percent-encoding, IDNA/Punycode and query strings.",
   "latest": "v0.2.0",
   "versions": {

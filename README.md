@@ -1,11 +1,11 @@
-# tigr-url
+# tigr_url
 
 URLs for Tigr: the WHATWG URL Standard parser and serializer, RFC 3986 reference resolution, percent-encoding sets, IDNA (UTS 46) with Punycode, and query strings. Pure Tigr, no dependencies. Verified on Windows x64.
 
 ## Install
 
 ```sh
-daomai install tigr-url
+daomai install tigr_url
 ```
 
 ## Quick start
