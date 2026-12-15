@@ -1,7 +1,7 @@
 {
   "name": "tigr_url",
   "description": "WHATWG URL parsing, RFC 3986 resolution, percent-encoding, IDNA/Punycode and query strings.",
-  "latest": "v0.2.0",
+  "latest": "v0.3.0",
   "versions": {
     "v0.1.1": {
       "url": "https://github.com/conkiubebong/tigr-url/releases/download/v0.1.1/tigr-url-v0.1.1.zip",
@@ -13,6 +13,12 @@
       "url": "https://github.com/conkiubebong/tigr-url/releases/download/v0.2.0/tigr-url-v0.2.0.zip",
       "sha256": "5ccfad552a8023a53fc6c41fdf1297b2d843b8af4a3d01067b3c819ba10acf4c",
       "date": "2026-12-12",
+      "dependencies": {}
+    },
+    "v0.3.0": {
+      "url": "https://github.com/conkiubebong/tigr_url/releases/download/v0.3.0/tigr_url-v0.3.0.zip",
+      "sha256": "182e09a435a7dbf3ee59a97df76d00965a3d4df9b870330c948dd190b3de2a4a",
+      "date": "2026-12-15",
       "dependencies": {}
     }
   },
