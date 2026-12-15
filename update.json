@@ -1,6 +1,10 @@
 {
   "name": "tigr_url",
   "description": "WHATWG URL parsing, RFC 3986 resolution, percent-encoding, IDNA/Punycode and query strings.",
+  "summary": "WHATWG URL parser and serializer, RFC 3986 reference resolution, percent-encoding sets, IDNA (UTS 46) with Punycode, and query strings.",
+  "domain": "http-web",
+  "use_when": "Use it to parse, resolve, normalize or build URLs and query strings, including internationalized hostnames.",
+  "keywords": ["url", "uri", "whatwg", "rfc 3986", "percent-encoding", "idna", "punycode", "query string"],
   "latest": "v0.3.0",
   "versions": {
     "v0.1.1": {
